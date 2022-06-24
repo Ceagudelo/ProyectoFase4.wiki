@@ -25,7 +25,7 @@ Realizar el pelado manual del mango para la obtención de la cascara, este méto
 
 Luego que se obtienen las cáscaras del mango se someten a un proceso de deshidratación para retirar el agua presente, las cáscaras que no se van a emplear en el proceso se almacenan a -20°C, la otra parte se somete al proceso de deshidratado a 80°C por 5 horas y por último, todo el producto que se ha sometido al proceso de deshidratación se realiza un proceso de molido, la referencia sugerida en el informe es Pulvex 200, este equipo pulveriza desde 20Kg/h a 4000Kg/h, está compuesto por turbinas de aspas (rotor), los insertos (cuchillas), la coraza (forro de molienda) y la criba (malla intercambiable) con la cual es controlada la granulometría del producto.
 
-**Fase 4. Caracterización fisicoquímica del producto **
+**Fase 4. Caracterización fisicoquímica del producto**
 
 El producto obtenido en el molido se caracterizó teniendo en cuenta los siguientes protocolos: 
 
