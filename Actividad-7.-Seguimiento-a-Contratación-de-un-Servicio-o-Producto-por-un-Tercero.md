@@ -38,5 +38,10 @@ Molino Pulverizador Serie MPV 150
 ![Captura de pantalla 2022-06-25 221710](https://user-images.githubusercontent.com/108158755/175797878-6f958ebd-94bd-4396-8894-ce87009a1e6e.png)
 
 
+Molino eléctrico Pulverizador Semillas Hiervas y Granos
+
+![Captura de pantalla 2022-06-25 221845](https://user-images.githubusercontent.com/108158755/175797921-f95b361b-a417-41f4-a30a-cc047547a46b.png)
+
+![Captura de pantalla 2022-06-25 221948](https://user-images.githubusercontent.com/108158755/175797981-89c13c42-2231-44ed-91c2-0766e8255087.png)
 
 
