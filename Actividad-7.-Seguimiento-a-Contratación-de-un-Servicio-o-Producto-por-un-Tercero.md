@@ -52,5 +52,20 @@ Centrifugas (Thermo Fisher Scientific®, Sorvall Legend XTR)
 ![Captura de pantalla 2022-06-25 222307](https://user-images.githubusercontent.com/108158755/175798098-69b07175-dc79-4ad5-936c-e5408fde5454.png)
 
 
+Centrifuga Kaida TG16G
+
+![Captura de pantalla 2022-06-25 224051](https://user-images.githubusercontent.com/108158755/175798443-14d040e8-d332-405b-a2db-6111f38d24aa.png)
+
+![Captura de pantalla 2022-06-25 224144](https://user-images.githubusercontent.com/108158755/175798459-3f47a60e-a779-4130-8a1f-fa3fb0718b79.png)
+
+
+Centrifuga Mikro 185 
+
+![Captura de pantalla 2022-06-25 224322](https://user-images.githubusercontent.com/108158755/175798483-7b8989d8-a5ac-4e6a-9c41-23560ce824b9.png)
+
+![Captura de pantalla 2022-06-25 224409](https://user-images.githubusercontent.com/108158755/175798492-7d2ab46b-bd07-49a3-a9fd-b67febad0d69.png)
+
+
+
 
 
