@@ -10,5 +10,7 @@ Deshidratador DY- 220H
 
 
 Horno Deshidratador 20 entrepaños
+
+
 ![Captura de pantalla 2022-06-25 220047](https://user-images.githubusercontent.com/108158755/175797557-5a232840-331e-4980-a08d-de03c0ac20c5.png)
 
