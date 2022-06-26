@@ -31,6 +31,12 @@ Molino Pulverizador
 ![Captura de pantalla 2022-06-25 221316](https://user-images.githubusercontent.com/108158755/175797824-c74780c6-6114-44db-8370-1f3a3f79d369.png)
 
 
+Molino Pulverizador Serie MPV 150
+
+![Captura de pantalla 2022-06-25 221527](https://user-images.githubusercontent.com/108158755/175797855-6e4a87f3-f859-47bb-ba30-35b8f52d81ce.png)
+
+![Captura de pantalla 2022-06-25 221710](https://user-images.githubusercontent.com/108158755/175797878-6f958ebd-94bd-4396-8894-ce87009a1e6e.png)
+
 
 
 
