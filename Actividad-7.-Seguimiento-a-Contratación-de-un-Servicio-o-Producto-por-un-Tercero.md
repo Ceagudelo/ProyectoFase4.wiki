@@ -69,6 +69,7 @@ Centrifuga Mikro 185
 Espectrofotómetro lector de micro placas (Synergy HT, BioTek®, Co. EUA)
 
 ![Captura de pantalla 2022-06-25 224705](https://user-images.githubusercontent.com/108158755/175798556-736a579a-e760-4eaa-ba74-2e3d57308c51.png)
+
 ![Captura de pantalla 2022-06-25 224738](https://user-images.githubusercontent.com/108158755/175798557-e8b1f62a-124b-4b8f-85cb-5b037dd44917.png)
 
 
