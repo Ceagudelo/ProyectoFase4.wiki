@@ -24,6 +24,13 @@ H40 HORNO DESHIDRATADOR A GAS – 20 BANDEJAS
 ![Captura de pantalla 2022-06-25 221036](https://user-images.githubusercontent.com/108158755/175797767-d58a60c3-f388-42a1-9d4d-7dc525b378e4.png)
 
 
+Molino Pulverizador
+
+![Captura de pantalla 2022-06-25 221216](https://user-images.githubusercontent.com/108158755/175797804-a8cab89b-8694-48a0-bd0e-99366766fc9f.png)
+
+![Captura de pantalla 2022-06-25 221316](https://user-images.githubusercontent.com/108158755/175797824-c74780c6-6114-44db-8370-1f3a3f79d369.png)
+
+
 
 
 
