@@ -47,7 +47,10 @@ Molino eléctrico Pulverizador Semillas Hiervas y Granos
 
 Centrifugas (Thermo Fisher Scientific®, Sorvall Legend XTR)
 
-![Captura de pantalla 2022-06-25 222231](https://user-imag
+![Captura de pantalla 2022-06-25 222231](https://user-images.githubusercontent.com/108158755/175798094-61197f45-4389-4874-a23e-cb58498fa0eb.png)
+
+![Captura de pantalla 2022-06-25 222307](https://user-images.githubusercontent.com/108158755/175798098-69b07175-dc79-4ad5-936c-e5408fde5454.png)
+
 
 
 
