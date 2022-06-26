@@ -2,8 +2,9 @@ Proyecto de Grado
 Fase 4 – Control y gestión del proyecto
 
 **Presentado Por**
-Humberto Buitrago Muñoz
+Humberto Buitrago Muñoz Codigo: 
 Cristian Eduardo Agudelo Código. 1.116.240.121
+Angela Nayedith Alarcon Alarcon Código: 1.051.475.808
 
 **Grupo**
 216009_2
