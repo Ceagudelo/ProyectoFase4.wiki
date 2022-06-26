@@ -21,6 +21,7 @@ H40 HORNO DESHIDRATADOR A GAS – 20 BANDEJAS
 
 ![Captura de pantalla 2022-06-25 220829](https://user-images.githubusercontent.com/108158755/175797724-87c9b5bc-b293-4817-a0ae-534a1c6b64ea.png)
 
+![Captura de pantalla 2022-06-25 221036](https://user-images.githubusercontent.com/108158755/175797767-d58a60c3-f388-42a1-9d4d-7dc525b378e4.png)
 
 
 
