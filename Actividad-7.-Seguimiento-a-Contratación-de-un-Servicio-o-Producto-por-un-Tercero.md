@@ -73,5 +73,61 @@ Espectrofotómetro lector de micro placas (Synergy HT, BioTek®, Co. EUA)
 ![Captura de pantalla 2022-06-25 224738](https://user-images.githubusercontent.com/108158755/175798557-e8b1f62a-124b-4b8f-85cb-5b037dd44917.png)
 
 
+Lector de Placas HTS PHERAstar FSX
+
+![Captura de pantalla 2022-06-25 225306](https://user-images.githubusercontent.com/108158755/175798643-68f3549f-dd52-40fe-8f4e-762ae2cf3640.png)
+
+![Captura de pantalla 2022-06-25 225347](https://user-images.githubusercontent.com/108158755/175798654-8f7aebf5-67c6-43d1-9e8d-cfc3a4222705.png)
+
+
+Homogeneizador Ultra Turrax
+
+![Captura de pantalla 2022-06-25 225456](https://user-images.githubusercontent.com/108158755/175798702-75f9081d-3e29-4775-9c0b-61cc2278fdf3.png)
+
+![Captura de pantalla 2022-06-25 225550](https://user-images.githubusercontent.com/108158755/175798704-cc4487fc-1458-4b91-b467-a69416dcac93.png)
+
+
+Incubadora de Laboratorio Estufa bacteriológica IN- 2003 de 36L
+
+![Captura de pantalla 2022-06-25 230235](https://user-images.githubusercontent.com/108158755/175798836-10ee0fea-d62e-435b-a78e-0fa373525fcd.png)
+
+![Captura de pantalla 2022-06-25 230320](https://user-images.githubusercontent.com/108158755/175798837-de0b9a0a-231d-4c31-ad61-c48d12e98263.png)
+
+
+PELTIER DE 185ML - THERMO SCIENTIFIC - 3915LT
+
+
+![Captura de pantalla 2022-06-25 230552](https://user-images.githubusercontent.com/108158755/175798914-f6ff4557-237d-4863-8e32-015264c77ba3.png)
+
+![Captura de pantalla 2022-06-25 230706](https://user-images.githubusercontent.com/108158755/175798915-076c8074-bb69-4df5-a017-a5eafec8f408.png)
+
+
+Incubadora de convección natural
+
+![Captura de pantalla 2022-06-26 075418](https://user-images.githubusercontent.com/108158755/175815158-80a2347a-3963-4d88-a76a-91ef0c0769fa.png)
+
+![Captura de pantalla 2022-06-26 075504](https://user-images.githubusercontent.com/108158755/175815182-0d2f54dd-5a62-457a-9bbf-3062681b8d7e.png)
+
+
+Reactivos empleados para el proyecto
+
+Etanol
+
+Comercialmente, este producto se encuentra en una concentración del 96 y el % respectivamente, para llegar a la concentración solicitada en el proyecto es necesario realiza diluciones y ajustar la concentración:
+
+
+![Captura de pantalla 2022-06-26 075951](https://user-images.githubusercontent.com/108158755/175815363-dfbd2290-c76a-4354-a31e-6da434e2d1ad.png)
+
+![Captura de pantalla 2022-06-26 080226](https://user-images.githubusercontent.com/108158755/175815403-d5eb101d-beb2-4d24-85e7-a5aa46add8ea.png)
+
+
+
+
+
+
+
+
+
+
 
 
