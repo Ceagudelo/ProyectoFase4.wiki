@@ -1,8 +1,3 @@
-![Captura de pantalla 2020-11-08 11 48 13](https://user-images.githubusercontent.com/108158755/175817149-5f0ebde2-4cc2-4db5-ab27-79cf479b8d2f.png)
-![Captura de pantalla 2020-11-08 11 48 15](https://user-images.githubusercontent.com/108158755/175817150-5dcbac24-2f17-4291-99ce-e1d7016aebff.png)
-![Captura de pantalla 2020-11-08 11 48 17](https://user-images.githubusercontent.com/108158755/175817153-c159332a-1735-4b73-b2cd-b3f6ba991fde.png)
-![Captura de pantalla 2020-11-08 11 48 18](https://user-images.githubusercontent.com/108158755/175817156-d3eb99c9-09de-4cbb-a7d4-c8fc43fb3c8f.png)
-![Captura de pantalla 2020-11-08 11 48 19](https://user-images.githubusercontent.com/108158755/175817159-a02491a2-531a-4c5f-8255-f3535637d0e5.png)
-![Captura de pantalla 2020-11-08 11 48 20](https://user-images.githubusercontent.com/108158755/175817160-7ccd89f0-c42f-48d2-87df-cfbc81958e7d.png)
-![Captura de pantalla 2020-11-08 11 48 22](https://user-images.githubusercontent.com/108158755/175817161-53723258-a763-4e8d-87ae-4eb980a69ec6.png)
-![Captura de pantalla 2020-11-09 19 30 31](https://user-images.githubusercontent.com/108158755/175817162-5b8d75ba-a9ba-4691-8f11-7f4d3921a864.png)
+
+![Captura de pantalla 2022-06-26 085214](https://user-images.githubusercontent.com/108158755/175817507-bb225538-7453-4f51-9ee1-0c29f814e9b7.png)
+
